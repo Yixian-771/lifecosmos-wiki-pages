@@ -16,7 +16,17 @@ The three tiers follow a strict logical progression: the norms of Elementary Cul
 
 ---
 
-## II. Threshold and Entry Point: Forgetting Self and World
+## II. The Entry Point: A Single Line of Guidance
+
+> Advanced Cultivation is given only a single line of guidance: once you recognize that "this world is not wrong; the one who is wrong is me," you can enter the realm of Advanced Cultivation.
+
+(Source: Chanyuan Collection · Cultivation Chapter · Advanced Cultivation)
+
+In later Lifechanyuan writings this guidance is commonly phrased as "this world is not wrong; if anything is wrong, it lies within myself." Its point is to take the cause of one's troubles and suffering back from the outside world to oneself: a person's situation reflects their consciousness, and change begins with "building the garden of one's heart" (Chanyuan Collection · Human Life Chapter · A Way to Know Oneself). It does not mean that ugly people and events "help us grow" — they only corrupt; what it asks is no complaining and no blaming, clear discernment, and taking responsibility oneself (Xuefeng Collection · Friendship Chapter · Talking with Dezhen Cao about the People and Events That Come to Us). The same short text also names who Advanced Cultivation is for: those whose human nature is already essentially perfect, not the general public.
+
+---
+
+## III. Threshold and Entry Point: Forgetting Self and World
 
 > Forgetting self and world is the highest level of Intermediate Cultivation and the lowest level of Advanced Cultivation.
 
@@ -26,7 +36,7 @@ Forgetting self and world serves as a transition threshold with dual attributes:
 
 ---
 
-## III. The Core Principle: Breaking Through Form
+## IV. The Core Principle: Breaking Through Form
 
 The fundamental logic of Advanced Cultivation is a systematic transcendence of all fixed forms:
 
@@ -38,7 +48,7 @@ This is not a license for arbitrary conduct. Rather, from the higher perspective
 
 ---
 
-## IV. The System of Advanced Practice Methods
+## V. The System of Advanced Practice Methods
 
 Advanced Cultivation prescribes no uniform numbered code. Instead, multiple specific methods guide practitioners in elevating consciousness toward the level of Celestial Beings. Methods documented in the Lifechanyuan writings include:
 
@@ -52,7 +62,7 @@ Advanced Cultivation prescribes no uniform numbered code. Instead, multiple spec
 
 ---
 
-## V. The Consciousness–Structure–Environment Mechanism
+## VI. The Consciousness–Structure–Environment Mechanism
 
 The deepest operating mechanism of Advanced Cultivation is the dynamic interplay of consciousness, LIFE structure, and living environment:
 
@@ -64,7 +74,7 @@ This mechanism reveals the essence of Advanced Cultivation: not the accumulation
 
 ---
 
-## VI. Relationship with the Negative Universe
+## VII. Relationship with the Negative Universe
 
 > To enter the negative universe, one must understand antimatter. Without any understanding of antimatter, a person cannot enter Advanced Cultivation. Without passing through Advanced Cultivation, it is difficult to enter the higher LIFE spaces of the negative universe.
 
@@ -74,7 +84,7 @@ Advanced Cultivation is intimately connected to the recognition of antimatter. S
 
 ---
 
-## VII. Relationship with Awakening to Buddha-Nature
+## VIII. Relationship with Awakening to Buddha-Nature
 
 > To awaken to Buddha-nature requires working at the level of one's fundamental nature. This is precisely what Advanced Practice in Lifechanyuan is for.
 

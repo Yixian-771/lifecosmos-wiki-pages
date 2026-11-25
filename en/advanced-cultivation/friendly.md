@@ -16,6 +16,20 @@ The Guide Xuefeng puts it most vividly:
 
 ---
 
+## Entering Advanced Cultivation takes just one sentence
+
+Advanced Cultivation is given a single line of guidance:
+
+> **Once you recognize that "this world is not wrong; the one who is wrong is me," you can enter the realm of Advanced Cultivation.**
+
+Lifechanyuan later puts it this way: **this world is not wrong; if anything is wrong, it lies within myself.**
+
+When you feel wronged, held back, abandoned, or out of options, the root of the problem is not outside but within. Your situation is you. Rather than complaining and blaming, build the garden of your heart — "Make yourself a flower, and butterflies will fly around you."
+
+Nor does this mean that ugly people and events come to "help you grow." They only corrupt; seeing them clearly and not jumping in is your own responsibility.
+
+---
+
 ## Where does Advanced Cultivation begin?
 
 It begins from "forgetting both self and world."

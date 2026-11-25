@@ -4,7 +4,7 @@
 
 ## Overview
 
-Advanced Cultivation is the third and highest tier of the Lifechanyuan cultivation system. Beginning from the threshold of "forgetting both self and world," its core lies in breaking through all rules, regulations, and prescribed forms — awakening to Buddha-nature, creating the life structure of a Celestial Being, and ultimately entering the higher LIFE spaces of the negative universe. As the Guide Xuefeng states: "Elementary Cultivation is spinning the cocoon; Intermediate Cultivation is nurturing new LIFE within the cocoon; Advanced Cultivation is breaking free from the cocoon and becoming a Celestial Being."
+Advanced Cultivation is the third and highest tier of the Lifechanyuan cultivation system. It is given only a single line of guidance — recognizing that "this world is not wrong; the one who is wrong is me" — and, beginning from the threshold of "forgetting both self and world," its core lies in breaking through all rules, regulations, and prescribed forms — awakening to Buddha-nature, creating the life structure of a Celestial Being, and ultimately entering the higher LIFE spaces of the negative universe. As the Guide Xuefeng states: "Elementary Cultivation is spinning the cocoon; Intermediate Cultivation is nurturing new LIFE within the cocoon; Advanced Cultivation is breaking free from the cocoon and becoming a Celestial Being."
 
 ---
 
@@ -32,7 +32,31 @@ The complete system also includes:
 
 ---
 
-## II. The Starting Point: Forgetting Self and World
+## II. The Single Line of Guidance: The World Is Not Wrong
+
+> Advanced Cultivation is the cultivation of those — as rare in human society as stars at dawn — who already possess an essentially perfect human nature. It is the cultivation that leads to the Ten-thousand-year World and the Elysium World; it is not the cultivation of the general public.
+>
+> Advanced Cultivation is given only a single line of guidance: once you recognize that "this world is not wrong; the one who is wrong is me," you can enter the realm of Advanced Cultivation.
+
+(Source: Chanyuan Collection · Cultivation Chapter · Advanced Cultivation)
+
+In later Lifechanyuan writings this guidance is usually phrased as:
+
+> This world is not wrong; if anything is wrong, it lies within myself.
+
+> Do you want to understand and know yourself? Then look at your present situation — your situation is you. … Every trouble and hardship we meet is a reflection of our own consciousness. To make life go as we wish, we must begin by building and reshaping ourselves — what Lifechanyuan calls "building the garden of one's heart" — and never resent or blame others, never resent or blame society.
+
+(Source: Chanyuan Collection · Human Life Chapter · A Way to Know Oneself)
+
+> When you meet what you consider unfair treatment, when you are suffering, when you are abandoned or held down, when you are unhappy, when you feel you have reached a dead end — remember: the cause is not that the Buddha or the Greatest Creator is unjust, not that gods and buddhas fail to answer, not that society is unfair, not that there are too many bad people, not that others misunderstand you. The root of the problem is surely not outside, but within yourself.
+
+(Source: Xuefeng Collection · Heart Chapter · Complaining and Blaming Are Weapons That Kill Kinship, Feeling and Love)
+
+This principle does not mean that "every ugly person and event that comes to us is there to help us grow." Take someone cheated in an investment scheme: the scheme succeeded and the go-between took his commission; the fault lies in the victim's own greed. Ugly people and events only corrupt; seeing them clearly and not jumping in is one's own responsibility. (See: Xuefeng Collection · Friendship Chapter · Talking with Dezhen Cao about the People and Events That Come to Us)
+
+---
+
+## III. The Starting Point: Forgetting Self and World
 
 > Forgetting self and world is the highest level of Intermediate Cultivation and the lowest level of Advanced Cultivation.
 
@@ -42,7 +66,7 @@ Forgetting self and world is the threshold between Intermediate and Advanced Cul
 
 ---
 
-## III. The Core Principle: Breaking Through Form
+## IV. The Core Principle: Breaking Through Form
 
 > All forms are cocoons. At the beginning of learning, the cocoon protects; once learning is complete, one must break through the form.
 
@@ -54,7 +78,7 @@ This reveals the fundamental tension in the Lifechanyuan system: norms are the m
 
 ---
 
-## IV. Awakening to Buddha-Nature: The Essence of Advanced Cultivation
+## V. Awakening to Buddha-Nature: The Essence of Advanced Cultivation
 
 > To awaken to Buddha-nature requires working at the level of one's fundamental nature. This is precisely what Advanced Practice in Lifechanyuan is for.
 
@@ -66,7 +90,7 @@ The essence of Advanced Cultivation is stripping away the layers of human nature
 
 ---
 
-## V. Specific Methods of Advanced Practice
+## VI. Specific Methods of Advanced Practice
 
 Advanced Practice does not prescribe a uniform set of rules. Instead, multiple methods guide practitioners in elevating their consciousness toward the level of Celestial Beings:
 
@@ -112,7 +136,7 @@ Using the operating principles of the universe's five elements as a framework fo
 
 ---
 
-## VI. Advanced Cultivation and the Negative Universe
+## VII. Advanced Cultivation and the Negative Universe
 
 > To enter the negative universe, one must understand antimatter. Without any understanding of antimatter, a person cannot enter Advanced Cultivation. Without passing through Advanced Cultivation, it is difficult to enter the higher LIFE spaces of the negative universe.
 
@@ -122,7 +146,7 @@ Advanced Cultivation is deeply connected to the recognition of antimatter. Scien
 
 ---
 
-## VII. The Goal: Becoming a Celestial Being
+## VIII. The Goal: Becoming a Celestial Being
 
 The endpoint of Advanced Cultivation is shedding the human form and entering the LIFE space of Celestial Beings:
 
