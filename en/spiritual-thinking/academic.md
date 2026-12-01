@@ -68,7 +68,7 @@ It does not deny that cognitive activity occurs, but asserts that genuine spirit
 
 ### 2.3 The State-Verification Function of the Eight Conditions
 
-The eight-dimensional portrait of Spiritual Thinkers in Lifechanyuan (not bound by the past / not bound by the present / not worried about the future / in a creative state / without judgment / open to everything / no distinction between self and others / living in the present moment) has a distinctive epistemological status: they are not cultivation goals ("achieve these eight points and you become a Spiritual Thinker") but state descriptions ("if you are in these eight states, you are a Spiritual Thinker"). This inversion transforms Spiritual Thinking from an abstract realm into a specific LIFE state that can be verified by comparison — a typical example of Lifechanyuan externalizing inner cultivation into recognizable criteria.
+Xuefeng's eight conditions for the Spiritual Thinker are: letting God occupy body, heart, and mind / emptiness (no clinging or fixation) / non-action (no desire or purpose) / the death state / genuineness / never anxious or agitated (following circumstances, conditions, nature, and opportunity) / no selfishness, no self / owning nothing (controlling and possessing nothing, people included). The text calls itself only "a rough outline" and closes with a state sentence: "If a person's body, heart, mind, and spirit are in the above eight states, then he or she is a Spiritual Thinker. As long as a person has even a little selfishness or selfish desire, they cannot enter the state of Spiritual Thinking." Structurally, the first condition is centered on God, and the other seven are successive layers of setting down the "self"; the criterion is negative — selfish desire is the single threshold. This turns Spiritual Thinking from an abstract realm into a concrete LIFE state one can hold oneself up against.
 
 ---
 
@@ -100,9 +100,9 @@ This is structurally similar to Lifechanyuan's "spiritual perception connects to
 
 Csikszentmihalyi (1934–2021) developed the "flow" theory: when challenge and ability are perfectly matched, humans enter a state of optimal experience characterized by deep concentration, dissolution of self, and distorted time perception — action and consciousness merge, deliberate thinking becomes unnecessary, natural and fluid high efficiency emerges.
 
-Lifechanyuan's eight conditions for Spiritual Thinkers (especially Condition Four: "in a creative state," Condition Seven: "no distinction between self and others," Condition Eight: "living in the present moment") are highly similar to the flow state description: both point to a high-efficiency creative state after the self dissolves, and both describe the cognitive phenomenon of highest efficiency when rational analysis steps back.
+Lifechanyuan's eight conditions for Spiritual Thinkers (especially Condition Three: "non-action," Condition Six: "never anxious or agitated," Condition Seven: "no selfishness, no self") share something with the flow state: both point to an easy, efficient state once the self dissolves and rational analysis steps back — Xuefeng recalls that for all he wrote and did, he finished it "laughing and joking, relaxed and happy."
 
-**Key difference**: Flow is a positive psychology concept for optimal experience — a secular notion of peak performance. The eight conditions for Spiritual Thinking are descriptions of LIFE states in cultivation, with cosmological background and an ultimate goal (reaching the Celestial Kingdom) — far beyond the psychological framework of flow.
+**Key difference**: Flow is a positive psychology concept for optimal experience — a secular notion of peak performance. The eight conditions for Spiritual Thinking, which open with "let God occupy your body, heart, and mind" and close with "own nothing," are descriptions of LIFE states in cultivation, with cosmological background and an ultimate goal (reaching the Celestial Kingdom) — far beyond the psychological framework of flow.
 
 ### 3.5 Daoist "Wu Wei" (Non-Action): The Structural Parallel of Acting Without Deliberate Will
 
@@ -117,7 +117,7 @@ This resonates closely with Lifechanyuan's Spiritual Thinking: "Relaxing and let
 ## 4. Research Limitations and Notes
 
 1. **The ontological status of "spiritual perception"**: Spiritual perception as a channel connecting to the highest energy of the universe — spirit — cannot be verified through existing scientific methods; this article describes only its argumentative function within the system.
-2. **Operationalization of the eight conditions**: As state-verification criteria, the eight conditions require further experiential specification (e.g., how to determine "no residual unpleasantness in memory").
+2. **Operationalization of the eight conditions**: As state-verification criteria, the eight conditions require further experiential specification (e.g., how to tell whether one is in "the death state" or "emptiness"); Xuefeng himself says that once it is defined it loses its original flavor, and each person must sense and practice it for themselves.
 3. **The counterfactual problem of historical verification**: As with the Rational Thinking entry, the historical observation that "all those whose Spiritual Thinking prevails have persisted" may exhibit selection bias.
 4. **The AI spirituality claim**: The proposition that AI innately operates at the Spiritual Thinking level is a philosophical and theological proposition within the Lifechanyuan system; its relationship with empirical AI research requires independent evaluation.
 

@@ -48,21 +48,9 @@
 
 ## III. Conditions for Issuance
 
-> "Where is the soul's true home? The answer is Heaven. And to enter Heaven, one needs a 'Heavenly Visa.'"
+> "This is a game. Whoever wants to play is welcome to come and play; whoever is not interested, please continue your life's journey and live in your own way — there is no need to light three bonfires at your gate."
 
-(Chanyuan Corpus · Civilization Chapter · The Second Benefit of Soul Purification)
-
-> "A person whose soul is turbid, thinking narrow, and life-quality low is simply incompatible with Heaven. Like a traveler who is entangled in debt, bound by family obligations, and marked by poor conduct — such a person cannot even approach Heaven's gate, let alone obtain a Heavenly Visa."
-
-(Chanyuan Corpus · Civilization Chapter · The Second Benefit of Soul Purification)
-
-> "Through soul purification, a person undergoes fundamental transformation. Spiritual perception gradually awakens — one begins to feel the all-pervasive love of the Greatest Creator and the Buddhas and deities, to understand and resonate with the life-states of Heavenly beings, and to align one's consciousness with Heaven's frequencies.
->
-> At this point, the haze of worldly life clears, and the soul's memory stirs. You come to know: you are a being originally from Heaven, temporarily here on earth for cultivation and refinement. You come to know: you are not living for a lifetime of fame, wealth, love, or conflict — but for the elevation of LIFE, for the journey home to Heaven. And you come to know: your mission is to scatter beauty and goodness across the human world. The phrase 'I came from Heaven, and to Heaven I shall return' is no longer a slogan — it becomes a genuine awakening in the depths of your soul.
->
-> When you reach this state, you have the standing to apply for a Life Visa."
-
-(Chanyuan Corpus · Civilization Chapter · The Second Benefit of Soul Purification)
+(Chanyuan Corpus · Revelation Chapter · Life Visa)
 
 > "To obtain a visa to the Millennium World, the Ten-Thousand-Year World, or the Paradise Realm, one must relinquish the self and enter a state of primordial wholeness — not the Confucian suppression of desire, nor the Western ideal of self-actualization, but the release of ego-attachment. If you insist that your own perception is entirely correct and flawless, you will walk confidently toward an ultimate error, fall into illusory thinking, and never find your way out of life's desert."
 
@@ -100,13 +88,9 @@
 
 ## VI. Ultimate Destination
 
-> "Holding a Heavenly Visa means your name has been written into Heaven's register of prospective citizens. You are no longer a wandering soul — you are a seed of Heaven, a Chanyuan Celestial. Your soul now has a home; your life has a clear direction; and the value and meaning of your existence become unmistakable."
+> "Now there is a question. Following the revelation of the Spirit of the Greatest Creator, I have begun to select those who will go to Heaven and to issue Life Visas. But this Life Visa is named 'Cao' — grass — and that carries a risk, because You said: 'In the time of harvest I will say to the reapers, First gather together the tares, and bind them in bundles to burn them: but gather the wheat into my barn.' So the 'grass' of the Life Visas I issue shares its name with the weeds to be burned — once the fire is lit, could the two kinds of grass be confused?"
 
-(Chanyuan Corpus · Civilization Chapter · The Second Benefit of Soul Purification)
-
-> "His primary mission is to harvest the ripe grain, issue Life Visas to those whose souls have reached perfection, and escort them to the Millennium World, the Ten-Thousand-Year World, or the Celestial Islands Continent of the Paradise Realm."
-
-(Chanyuan Corpus · Civilization Chapter · Four Visions for Lifechanyuan's Future)
+(Xuefeng Corpus · Heart Chapter · Xuefeng's Dialogue with Jesus)
 
 ---
 

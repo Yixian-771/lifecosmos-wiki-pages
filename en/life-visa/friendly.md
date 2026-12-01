@@ -46,15 +46,15 @@ Think of it like a cosmic GPS lock — once the visa is embedded in your life-st
 
 ## Who qualifies?
 
-Not everyone is ready. The texts are honest about this:
+Xuefeng calls it a game, and you are free to come or go:
 
-> "A person whose soul is turbid, thinking narrow, and life-quality low is simply incompatible with Heaven. Like a traveler who is entangled in debt, bound by family obligations, and marked by poor conduct — such a person cannot even approach Heaven's gate, let alone obtain a Heavenly Visa."
+> "This is a game. Whoever wants to play is welcome to come and play; whoever is not interested, please continue your life's journey and live in your own way."
 
-What *does* qualify someone? The teaching describes a kind of inner transformation:
+If you do want to go, the key is setting yourself down:
 
-Spiritual perception awakens. You begin to genuinely feel a pervasive, loving presence in the universe. Your consciousness begins to resonate with something beyond the noise of everyday life. The fog of worldly concerns lifts, and a deep memory surfaces — a sense that you originally came from somewhere better, that your time here is a temporary passage, that there is a reason for your being here beyond accumulation and survival.
+> "To obtain a visa to the Millennium World, the Ten-Thousand-Year World, or the Paradise Realm, one must relinquish the self and enter a state of primordial wholeness — not the Confucian suppression of desire, nor the Western ideal of self-actualization, but the release of ego-attachment."
 
-When "I came from Heaven, and to Heaven I shall return" shifts from a phrase you've read to a truth you feel in your core — that's the moment you're ready to apply.
+Since November 1, 2025, being named a Chanyuan Celestial no longer depends on culture, ethnicity, nation, religion, education, or status: anyone who vows to the Greatest Creator 'I am willing to uphold the principles of Chanyuan, follow the procedures of the Second Home, and become a Chanyuan Celestial' can be named one.
 
 ---
 

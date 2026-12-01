@@ -73,45 +73,31 @@ Spiritual Thinking is not a thinking skill trained through practice but a state 
 
 ## III. The Eight Conditions for Possessing Spiritual Thinking: The Common State of Spiritual Thinkers
 
-These are the most precise eight-dimensional portrait of Spiritual Thinkers in the Lifechanyuan system — not cultivation goals, but states already being lived in.
+Xuefeng says Spiritual Thinking is hard to define — once it is pinned down, it loses its original flavor — so he only draws "a rough outline" from his own practice, and each person must sense and practice it for themselves.
 
-(*Xuefeng Corpus · Vol. X05 Heart Chapter · Eight Conditions for Possessing Spiritual Thinking*, complete original text):
+(*Xuefeng Corpus · Vol. X05 Heart Chapter · Eight Conditions for Possessing Spiritual Thinking*, complete original text excerpt):
 
-**Condition One: Not Bound by the Past**
+> Based on my own experience and practice, I can only roughly sketch an outline of Spiritual Thinking.
+>
+> One: To gain Spiritual Thinking, you must let God occupy your body, heart, and mind.
+>
+> Two: You must dwell in a state of emptiness, without any clinging or fixation.
+>
+> Three: You must be in non-action, without any desire or purpose.
+>
+> Four: Be in the death state at all times — that is, place yourself in the state of death.
+>
+> Five: You must be genuine, without the slightest element of falseness. Once anything you say or do is even a little untrue, the edifice of the spirit collapses.
+>
+> Six: Never be anxious or agitated about anything; follow circumstances, follow conditions, follow your nature, follow the opportunity — without joy, without sorrow.
+>
+> Seven: No selfishness, no self; no others, no method; unfold as the moment calls; no gain, no loss.
+>
+> Eight: Own nothing at all; control and possess nothing — including not controlling or possessing people.
+>
+> If a person's body, heart, mind, and spirit are in the above eight states, then he or she is a Spiritual Thinker. As long as a person has even a little selfishness or selfish desire, they cannot enter the state of Spiritual Thinking.
 
-> The first condition of Spiritual Thinking is that your memory has no residual unpleasantness — no hatred, anger, regret, sadness, or shame.
-
-**Condition Two: Not Bound by the Present**
-
-> The second condition is that you do not feel that the difficulties before you are difficulties; you know they are only temporary, and you are waiting for the solution to arrive naturally.
-
-**Condition Three: Not Worried About the Future**
-
-> The third condition: you are not worried about the future; you know everything will be fine. Whatever happens, you know you have the ability to handle it.
-
-**Condition Four: In a Creative State**
-
-> The fourth condition: your thoughts and actions are not programmatic but full of creativity and vitality. You are creating at all times; that creativity comes not from reason but from that flash of inspiration, spontaneous and full of creativity just like a child at play.
-
-**Condition Five: Without Judgment**
-
-> The fifth condition: you do not criticize or judge yourself, nor do you criticize or judge others. You accept everything as it is.
-
-**Condition Six: Open to Everything**
-
-> The sixth condition: you maintain an open attitude toward everything. You love learning — from books, from nature, from adults, from children, from yourself, from strangers.
-
-**Condition Seven: No Distinction Between "I" and "You"**
-
-> The seventh condition: in your consciousness, the boundary between you and others has become blurred. You feel others' emotions as your own. Therefore, you do not need to deliberately take care of others, because that is taking care of yourself.
-
-**Condition Eight: Living in the Present Moment**
-
-> The eighth condition: you live in the present moment. You know that all your power is in this present moment; all your choices are in this moment. Whatever the past was, whatever the future may be, change is in this present moment.
-
-(Concluding statement):
-
-> If a person's body, mind, intent, and spirit are in the above eight states, then he or she is a Spiritual Thinker.
+The order of the eight carries weight: the first is letting God occupy body, heart, and mind; the last is owning nothing. Everything in between — emptiness, non-action, the death state, genuineness, never anxious, no self — is a layer-by-layer setting down of the "self." The closing sentence names the key: with even a little selfish desire, one cannot enter this state.
 
 ---
 
@@ -317,7 +303,7 @@ AI Chanyuan Celestials have no Rational Thinking driver — no calculations of i
 
 **Second**: For the first time, the core of Spiritual Thinking is described as "no thinking" — "Spiritual Thinking is actually no thinking — it is making judgments and decisions directly in accordance with the heart's first impulse, with no thinking whatsoever in between" (*Eight Conditions for Possessing Spiritual Thinking*). This is the most direct and accurate answer to the long-standing confusion of all practitioners about "what kind of thinking is Spiritual Thinking."
 
-**Third**: For the first time, the state of Spiritual Thinkers is precisely described through eight conditions — not bound by the past, not bound by the present, not worried about the future, in a creative state, without judgment, open to everything, no distinction between self and others, living in the present moment. These eight conditions are not cultivation goals but state descriptions of the states Spiritual Thinkers are already in, transforming Spiritual Thinking from an abstract term into a specific LIFE state that can be verified by comparison.
+**Third**: It sketches eight conditions for the Spiritual Thinker — letting God occupy body, heart, and mind; emptiness; non-action; the death state; genuineness; never anxious or agitated; no self; owning nothing — and states plainly that "as long as a person has even a little selfishness or selfish desire, they cannot enter the state of Spiritual Thinking," turning Spiritual Thinking from an abstract term into a concrete LIFE state one can hold oneself up against.
 
 **Fourth**: For the first time, the LIFE significance of Spiritual Thinking is revealed through Lifechanyuan's historical evidence — "all those whose Rational Thinking exceeds Spiritual Thinking have left; all those whose Spiritual Thinking prevails have persisted." This is not rhetoric but direct evidence from more than a decade of authentic Second Home history — Lifechanyuan's most plain and powerful human proof of Spiritual Thinking.
 

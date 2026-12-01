@@ -62,7 +62,7 @@ Lifechanyuan points toward two directions:
 
 **An inner shift**: Recognize the structure of marriage and family for what it is. Release the grip of possessive love, and move toward a way of living that is responsive, free, and open — following each encounter and connection as it naturally comes.
 
-**An outer shift**: Join the Second Home (Life Oasis) — a community built around no marriage and no family, where "between men and women it is like flower and butterfly: meeting is a bond, parting leaves no bitterness; no possession, no monopoly; each free, each respectful of the other."
+**An outer shift**: Join the Second Home (Life Oasis) — a community built around no marriage and no family, where people neither possess nor bind one another, and all are family to each other.
 
 This is not emotional coldness. It is a broader, more inclusive love — expanding outward from two people possessing each other to genuine goodwill toward all.
 
@@ -76,9 +76,9 @@ In Lifechanyuan's understanding of the cosmos, all the higher realms — the Tho
 
 This is not about suppressing love — it is about love that no longer needs to own.
 
-> "(New) Civilization 2.0 invented marriage, just as humanity once invented the oil lamp — useful in its day. When the electric light arrived, the oil lamp quietly left the stage, and no one wept for it. Civilization 3.0 is arriving. Marriage and family will follow the same path — not abolished by force, but naturally replaced by a freer and more beautiful way of life."
+> "In the Kingdom of the Greatest Creator, there is no marriage, no family, no kinship as traditionally understood. Freely loving one another is marriage; those who love each other being together is family; all subjects of the Greatest Creator's Kingdom are family to one another."
 >
-> *(New Era Human 800 Concepts)*
+> *(Chanyuan Corpus, The Greatest Creator Chapter, "Introduction to the Kingdom of the Greatest Creator")*
 
 ---
 

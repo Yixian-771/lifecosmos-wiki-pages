@@ -12,12 +12,11 @@ Within the Lifechanyuan system, the spousal relationship, the institution of mar
 
 | Source | Relevant sections | Main argument |
 |--------|------------------|---------------|
-| New Era Human 800 Concepts, 4th ed. | Concepts 84, 239, 329, 559, 592–594, 602–631, 638, 707 | Definition · harms · path forward · Heaven state |
+| New Era Human 800 Concepts, 4th ed. | Concepts 84, 239, 329, 559, 592–594, 601–605, 607–615, 617, 618, 620–631, 707 | Definition · harms · path forward · Heaven state |
 | Xuefeng Corpus, Hall of Fame | "Commentary on Harmony Rescuing Crisis" | Selfishness root-cause argument |
 | Xuefeng Corpus, Political Essays | "18 Things" · "Hundun Economics" | Social program for dissolving marriage |
 | Chanyuan Corpus, The Greatest Creator | "Introduction to the Kingdom" | Heaven has no marriage |
 | Chanyuan Corpus, Thirty-Six Bagua | Ethics Formation · Sentiment Formation | Marriage as one of the thirty-six traps |
-| Chanyuan Corpus, Civilization | "Four Visions for Lifechanyuan's Future" | Civilization 3.0 dissolves marriage |
 | Guide's Other Writings | 2006 "Traps of Life"; 2026 "No. 230 Inner Mechanism" | Trap argument; Heaven's no-marriage rule |
 
 ---
@@ -36,7 +35,7 @@ This position has surface similarities with monastic traditions in Buddhism and 
 
 ### 1.3 Historical Positioning of Marriage
 
-Original texts place marriage within an evolutionary framework: "Civilization 2.0 invented marriage, just as humanity once invented the oil lamp — useful in its day. Civilization 3.0 is arriving; marriage and family will naturally be replaced, not abolished by force" (Concept 606). This is an evolutionary, not abolitionist, position — the emphasis is on natural supersession, not coercive dismantling.
+The texts also say where marriage and family are headed: in the future "the marriage system and the small-family model will disappear. People will live, work, and dwell together in international extended families. The care of the elderly and the raising of children will be taken on by the community as a whole" (Xuefeng Corpus, Political Essays, "Introduction to Hundun Economics"). At the same time, "leaving family is not leaving loved ones … not abandoning one's responsibilities" (Concept 622). What one leaves is the traditional life program, not affection or responsibility.
 
 ---
 

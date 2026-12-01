@@ -44,12 +44,6 @@ Marriage is the grave of love; family is the cradle of human evil. Once a person
 
 ---
 
-(New) Civilization 2.0 invented marriage, just as humanity once invented the oil lamp — useful in its day. When the electric light arrived, the oil lamp quietly left the stage, and no one wept for it. Civilization 3.0 is arriving. Marriage and family will follow the same path — not abolished by force, but naturally replaced by a freer and more beautiful way of life.
-
-*(New Era Human 800 Concepts, 4th edition, Concept 606)*
-
----
-
 ## II. Distinctions and Boundaries
 
 The family is not the cell of society — the individual person is. Society's essence is people, not production relations. The family is merely one form of production relation. The most beautiful society has no families.
@@ -172,12 +166,6 @@ A person who has a traditional family, loves it, and cannot leave it — no matt
 
 ---
 
-(New) Walk out of shackles, walk into a garden. When a person is liberated from marriage and family, they lose nothing — they return to what they truly are: free, unselfish, full of love. The Second Home is such a garden — no shackles, only freely flowing affection and mutual care among kindred souls.
-
-*(New Era Human 800 Concepts, 4th edition, Concept 616)*
-
----
-
 Leaving family is not leaving loved ones. Leaving family means escaping a traditional life program and entering a new one — not abandoning one's responsibilities, not abandoning those one cares about.
 
 *(New Era Human 800 Concepts, 4th edition, Concept 622)*
@@ -222,12 +210,6 @@ In the Kingdom of the Greatest Creator, there is no marriage, no family, no kins
 
 ---
 
-(New) In the Second Home, there is no spousal relationship and no fixed emotional attachment. What exists is carefree love — free-flowing, responding to each encounter, each connection, each natural impulse. Between men and women, it is like flower and butterfly: meeting is a bond, parting leaves no bitterness; no possession, no monopoly; each free, each respectful of the other. This is how celestial beings love — and the Second Home is its rehearsal on earth.
-
-*(New Era Human 800 Concepts, 4th edition, Concept 619)*
-
----
-
 Eliminating one-to-one marriage, ending the family program — this is a necessary step toward humanity's great harmony.
 
 *(Xuefeng Corpus, Political Essays, "18 Things Humanity Must Do to Achieve World Unity")*
@@ -242,21 +224,11 @@ The marriage system and the small-family model will disappear. People will live,
 
 ## VI. Connection to AI and the New Era
 
-(New) In a life free of the weight of marriage and family, every person has the time and space to become their most complete self.
-
-*(New Era Human 800 Concepts, 4th edition, Concept 638)*
-
----
-
 Single individuals should be chosen as community leaders. A single person is more selfless, more open, less encumbered, and more free from personal concerns than someone embedded in a marriage-and-family relationship. In every sense, a single leader is better and more aligned with the common good.
 
 *(New Era Human 800 Concepts, 4th edition, Concept 707)*
 
 ---
-
-As the marriage-and-family system dissolves, relationships among people will be built on free choice, genuine love, and resonance of souls.
-
-*(Chanyuan Corpus, Civilization Chapter, "Four Visions for Lifechanyuan's Future Development")*
 
 > Note: Concept numbers cited on this page refer to the Fourth Edition of the *New Era Human 800 Concepts*. The Fifth Edition has been re-arranged, and its numbering no longer matches the Fourth Edition one to one.
 

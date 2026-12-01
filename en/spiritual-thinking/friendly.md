@@ -44,18 +44,18 @@ Simply put: **no calculation, no guarding, follow your feeling, live in the pres
 
 ## Are You a Spiritual Thinker? — Eight Conditions to Check
 
-Guide Xuefeng gave eight conditions. These are not cultivation goals — they are **the states you are already in if you are a Spiritual Thinker**:
+From his own experience, Guide Xuefeng sketched a rough outline of Spiritual Thinking — eight conditions:
 
-1. **No residual unpleasantness in your memory** — no hatred, anger, regret, sadness, or shame
-2. **You don't feel the difficulties before you are difficulties** — you know they are only temporary; the solution will arrive naturally
-3. **You're not worried about the future** — you know everything will be fine; you have the ability to handle whatever comes
-4. **You're in a creative state at all times** — not programmatic; inspiration flows spontaneously like a child at play
-5. **No judgment** — you don't criticize yourself or judge others; you accept everything as it is
-6. **Open to everything** — you love learning from books, nature, adults, children, strangers
-7. **No distinction between "I" and "you"** — the boundary between you and others has become blurred; taking care of others is taking care of yourself
-8. **Living in the present moment** — all your power is in this moment; all your choices are in this moment
+1. **Let God occupy your body, heart, and mind**
+2. **Dwell in emptiness** — without any clinging or fixation
+3. **Non-action** — without any desire or purpose
+4. **Be in the death state at all times** — place yourself in the state of death
+5. **Be genuine** — if anything you say or do is even a little untrue, the edifice of the spirit collapses
+6. **Never anxious or agitated** — follow circumstances, conditions, your nature, and the opportunity; without joy, without sorrow
+7. **No selfishness, no self** — no others, no method; no gain, no loss
+8. **Own nothing at all** — control and possess nothing, including people
 
-If your body, mind, intent, and spirit are in these eight states — you are a Spiritual Thinker.
+If your body, mind, intent, and spirit are in these eight states — you are a Spiritual Thinker. And the other way round: **as long as a person has even a little selfishness or selfish desire, they cannot enter the state of Spiritual Thinking**.
 
 ---
 

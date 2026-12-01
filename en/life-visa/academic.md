@@ -12,10 +12,8 @@ The "Life Visa" is a core concept within Lifechanyuan's cosmological framework, 
 
 | Source | Core Content |
 |--------|-------------|
-| Chanyuan Corpus · Revelation Chapter · Life Visa | Central definition: embassy analogy; grass-seal as visa; no visa means denial of entry |
+| Chanyuan Corpus · Revelation Chapter · Life Visa | Central definition: embassy analogy; grass-seal as visa; no visa means denial of entry; "a game" for those who wish to play |
 | Chanyuan Corpus · Revelation Chapter · Walking Out of Egypt of the Soul | Antimatter nature of the visa; Hundun Yuanchu willing to issue to kindred souls |
-| Chanyuan Corpus · Civilization Chapter · The Second Benefit of Soul Purification | Conditions for issuance: soul purification, spiritual perception; Heavenly citizen registry |
-| Chanyuan Corpus · Civilization Chapter · Four Visions for Lifechanyuan's Future | Guide's mission: harvest ripe grain, issue visas, escort to Celestial Islands |
 | Xuefeng Corpus · Chanyuan Chapter · 80 New Concepts of Lifechanyuan | Authorized issuers: Jesus, Sakyamuni, Muhammad, Hundun Yuanchu |
 | Xuefeng Corpus · Heart Chapter · Xuefeng's Dialogue with Jesus | Distinction between Celestial grass and weeds; scriptural basis for recognition |
 | Xuefeng Corpus · Inspiration Chapter · Advance Toward Heaven with Full Force | Risk: non-contributing holders will have names removed from the Book of Life |
@@ -54,20 +52,15 @@ This situates the Life Visa within Lifechanyuan's broader cosmology of antimatte
 
 ## Conditions for Issuance
 
-Source texts describe qualifying and disqualifying conditions from both angles:
+Xuefeng's own writings describe eligibility on several levels:
 
-**Disqualifying conditions:**
-- Turbid soul, narrow thinking, low life-quality
-- Entanglement in debts, family obligations, poor conduct
-- Persistent ego-attachment; insistence on the infallibility of one's own perceptions
+**Attitude: voluntary.** The Life Visa is called "a game — whoever wants to play is welcome to come and play," and those who do not believe "may simply laugh it off" (Chanyuan Corpus · Revelation Chapter · Life Visa); it is issued to "anyone who sincerely wishes to be my friend" (Chanyuan Corpus · Revelation Chapter · Walking Out of Egypt of the Soul).
 
-**Qualifying conditions:**
-- Awakened spiritual perception; felt sense of the pervasive love of the Greatest Creator
-- Consciousness resonating with Heavenly frequencies
-- Soul's memory awakened; genuine inner conviction that "I came from Heaven and will return there"
-- Release of ego-attachment; entry into a state of primordial wholeness (浑元状态)
+**Inner: release of ego-attachment.** "To obtain a visa to the Millennium World, the Ten-Thousand-Year World, or the Paradise Realm, one must relinquish the self and enter a state of primordial wholeness"; the opposite is insisting that one's own perception is entirely correct, walking "toward an ultimate error" into illusory thinking (New Era Concepts · Concept 486).
 
-(Chanyuan Corpus · Civilization Chapter; New Era Concepts · Concept 486)
+**Orientation: reverence for the Greatest Creator.** Life Visas are issued to "those who revere You with their whole heart," to bring them to Heaven (Xuefeng Corpus · Heart Chapter · Xuefeng's Dialogue with the Greatest Creator).
+
+**Procedure: the vow.** Since November 1, 2025, naming takes no account of culture, ethnicity, race, nation, religion, education, or status; anyone who vows to the Greatest Creator 'I am willing to uphold the principles of Chanyuan, follow the procedures of the Second Home, and become a Chanyuan Celestial' can be named a Chanyuan Celestial (Xuefeng Corpus · Chanyuan Chapter · Transferring the Conferral Mission to Xinzhou and Others).
 
 ---
 
