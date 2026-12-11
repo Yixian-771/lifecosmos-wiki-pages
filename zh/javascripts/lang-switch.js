@@ -13,3 +13,17 @@ document$.subscribe(function () {
     link.href = "/" + lang + "/" + pageSuffix;
   });
 });
+
+// Open the other first-visit guide with a full navigation. Material's instant
+// navigation can use the alternate home URL before the page link is updated.
+window.addEventListener("click", function (event) {
+  if (!/^\/(zh|en)\/first-visit\/?$/.test(window.location.pathname)) return;
+  if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+
+  var alternate = event.target.closest?.('.md-select__link[hreflang="zh"], .md-select__link[hreflang="en"]');
+  if (!alternate) return;
+
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  window.location.assign("/" + alternate.hreflang + "/first-visit/");
+}, true);
