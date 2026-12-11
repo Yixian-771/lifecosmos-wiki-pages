@@ -339,7 +339,7 @@ nav:
   - F Coin: f-coin/index.md
 
 extra_javascript:
-  - javascripts/lang-switch.js
+  - javascripts/lang-switch.js?v=20261211
 
 extra:
   alternate:
