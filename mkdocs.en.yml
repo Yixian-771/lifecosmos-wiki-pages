@@ -3,6 +3,7 @@ site_url: "http://wiki.lifecosmos.org/en/"
 docs_dir: en
 site_dir: site/en
 use_directory_urls: true
+copyright: '<a href="/en/first-visit/">First time here? Come talk with us →</a>'
 
 theme:
   name: material
@@ -30,6 +31,7 @@ plugins:
 
 nav:
   - Home: index.md
+  - "First Time Here?": first-visit/index.md
   - 📚 Entry Catalog: catalog/index.md
   - Global Government: global-government/index.md
   - Sound Wave Energy: sound-wave-energy/index.md
